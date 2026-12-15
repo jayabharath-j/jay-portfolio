@@ -56,3 +56,9 @@
 .hero-actions,.hero-social,.role{justify-content:center}
 @media(max-width:790px){.hero{min-height:auto}.hero-inner{padding:64px 0 68px}}
 @media(max-width:520px){.hero-inner{padding:46px 0 55px}.role{min-height:1.3em}}
+
+/* Keep rotation controls available to keyboard users, without visible icons in the resting layout. */
+.role-pause:not(:focus-visible),.rotation-control:not(:focus-visible){
+ position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+ clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0;
+}
