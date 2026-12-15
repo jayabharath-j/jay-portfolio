@@ -1,12 +1,10 @@
 import resumePdf from './assets/Jayabharath_J_CV.pdf?inline'
-import portraitImage from './assets/portrait.webp?inline'
-import portraitAsset from './assets/portrait.webp?url&no-inline'
 
 export const profile = {
   name: 'Jayabharath J.', email: 'jayabharath.ai@gmail.com',
   github: 'https://github.com/jayabharath-j',
   linkedin: 'https://www.linkedin.com/in/mejayabharath/',
-  phone: '+91 70105 65950', portrait: portraitImage, portraitFallback: portraitAsset, resume: resumePdf,
+  phone: '+91 70105 65950', resume: resumePdf,
   location: 'Chennai, Tamil Nadu, India'
 }
 export const projects = [

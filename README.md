@@ -24,7 +24,7 @@ The workflow sets the canonical URL and sitemap from GitHub Pages configuration.
 
 ## Maintenance and contact
 
-Personal details and all project data are in `src/data.js`. The professional portrait and original downloadable CV are in `src/assets/`; `public/social-preview.webp` is the social sharing portrait. Replace the CV file with a new CV of the same filename when it changes, then rebuild. The photo, CV, email and phone number intentionally become public on a public hosting deployment. Review them before publishing.
+Personal details and all project data are in `src/data.js`. The original downloadable CV is in `src/assets/`. The home page uses a photo-free, centered introduction. Replace the CV file with a new CV of the same filename when it changes, then rebuild. The CV, email and phone number intentionally become public on a public hosting deployment. Review them before publishing.
 
 The enquiry form validates fields and prepares an email or WhatsApp draft. Visitors must send the draft themselves. To send directly from the website, create a Formspree account and a verified form, then configure `VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/YOUR_ID` in `.env.local` for local builds or set the same name as a GitHub Actions repository variable for Pages. Rebuild and test message receipt. Do not put secrets into the public frontend.
 
